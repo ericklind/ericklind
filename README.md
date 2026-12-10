@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ericklind
-- 👀 I’m interested in AI development
-- 🌱 I’m currently learning Svelte and Solana
-- 💞️ I like makine stuff that's useful
+- 👀 I’m interested in AI development.
+- 🌱 I’m currently learning Svelte and Arduino.
+- 💞️ I like making stuff that people actually use.
 - 📫 How to reach me? @ericklind on instagram
 
 More to come....
